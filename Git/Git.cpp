@@ -32,14 +32,6 @@ void BubbleSort(Person* array[], int count)
     } while (exchange); // повторяем, если за цикл была хотя бы одно перестановка
 }  // если перестановок не было - то массив отсортирован
 
-void Print(Person* p[], int count) // функция вывода данных на экран
-{
-    for (int i = 0; i < count; i++)
-    {
-        cout << "id: " << p[i]->id << " Name: " << p[i]->Name << " age: " << p[i]->age << " gender: " << p[i]->gender
-            << " Company: " << p[i]->company << endl;
-    }
-}
 
 int main()
 {
@@ -57,5 +49,5 @@ int main()
     Person* p[size]; // массив указателей
     for (int i = 0; i < size; i++) p[i] = &persons[i]; // присваиваем каждому указателю адрес соответствующего элемента массива данных
     BubbleSort(p, size); // сортируем массив указателей на данные
-    Print(p, size); // выводим результат
+    
 }
